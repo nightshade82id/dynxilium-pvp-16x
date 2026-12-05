@@ -2,16 +2,20 @@
 
 **Dynxilium PvP** is a monochrome resource pack designed to provide a **clean and lightweight visual experience** for _Crystal PvP_ and _Mace PvP_.
 
+> [!IMPORTANT]
+> This resource pack are mainly for Minecraft: Bedrock Edtion. Some features may not available on Minecraft: Java Edition.
+
 ---
 
 ## Features
 
 - 16x16 textures
-- 1-pixel fire overlay
+- 1-pixel fire texture
 - Clean obsidian, glowstone, end crystal, and respawn anchor textures
 - Black-and-white style for Diamond and Netherite armor and weapons
 - Small totem
 - Minimal particle textures (**Bedrock-only**)
+- Low shield (**Bedrock-only**)
 - **Supports Java and Bedrock**
 
 ---
@@ -26,7 +30,7 @@
 
 ## Installation
 
-Installation instructions for **Minecraft: Java Edition** and **Minecraft: Bedrock Edition** on Windows and Linux.
+Installation instructions for **Minecraft: Java Edition** and **Minecraft: Bedrock Edition** on Windows, Linux, and Android.
 
 ### Minecraft: Java Edition
 
@@ -34,7 +38,8 @@ Installation instructions for **Minecraft: Java Edition** and **Minecraft: Bedro
    2. Open your `.minecraft` directory:
       - **Windows**: Press **Win + R**, type `%appdata%\.minecraft`, and press **Enter**.
       - **Linux**: Open `~/.minecraft/`.
-   3. Copy or move the ZIP file to the `resourcepacks` directory.
+      - **Android**: Open your _PojavLauncher_ instance folder.
+   3. Copy or move the downloaded ZIP file to the `resourcepacks` directory.
 
       > Locations may vary when using separate instance folder, custom launcher, or third-party launcher.
 
@@ -44,12 +49,13 @@ Installation instructions for **Minecraft: Java Edition** and **Minecraft: Bedro
    2. Open your Minecraft Bedrock directory:
       - **Windows**: Press **Win + R**, type `%appdata%\Minecraft Bedrock\Users\Shared\games\com.mojang`, and press **Enter**.
       - **Linux**: Open `~/.var/app/io.mrarm.mcpelauncher/data/mcpelauncher/games/com.mojang/`.
-   3. Copy or move the `.mcpack` file to `resource_packs` directory.
+      - **Android**: Open your file manager, go to `/storage/emulated/0/Android/data/com.mojang.minecraftpe/games/com.mojang` or `/storage/emulated/0/games/com.mojang`.
+   3. Copy or move the downloaded `.mcpack` file to `resource_packs` directory.
 
-      > The Linux path above is an example for the **Minecraft Bedrock Launcher** official Flatpak package. Locations may vary when using other launchers.
+      > The Linux path above is an example for the [**Minecraft Bedrock Launcher**](https://flathub.org/en/apps/io.mrarm.mcpelauncher). Locations may vary when using other launchers.
 
 ---
 
 ## License
 
-Licensed under **CC BY-NC-SA 4.0**
+Licensed under **GNU General Public License v3.0**. Read [LICENSE.md](LICENSE.md) for more details.
